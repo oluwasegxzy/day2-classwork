@@ -1,6 +1,6 @@
 #stage 1: Build the app
 
-FROM node:alphine as build
+FROM node:alpine as build
 
 WORKDIR /app
 
